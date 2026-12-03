@@ -77,6 +77,11 @@ textarea {
   color: var(--gold-bright);
 }
 
+.announcement-bar a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Header */
 .site-header {
   position: sticky;
@@ -265,6 +270,26 @@ textarea {
   letter-spacing: 0.14em;
   font-size: 0.85rem;
   color: var(--text-light);
+  padding: 0.25rem 0;
+}
+
+.mobile-wa-link {
+  color: #5ee38c !important;
+  font-weight: 600;
+}
+
+.mobile-currency-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--border-light);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.mobile-currency-row .currency-toggle {
+  display: inline-flex;
 }
 
 .search-drawer {
@@ -379,6 +404,74 @@ h2 {
 
 .btn-full {
   width: 100%;
+}
+
+.btn-sm {
+  padding: 0.6rem 1.05rem;
+  font-size: 0.72rem;
+}
+
+.btn-whatsapp {
+  background: #1b4d30;
+  border: 1px solid #25d366;
+  color: #eafff2;
+  margin-top: 0.65rem;
+}
+
+.btn-whatsapp:hover {
+  background: #22663f;
+  border-color: #46e682;
+}
+
+.salon-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
+.footer-contact {
+  margin-top: 0.75rem !important;
+  color: var(--gold-bright) !important;
+}
+
+.footer-contact a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 75;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #143622;
+  border: 1px solid #25d366;
+  color: #f4fff8;
+  padding: 0.75rem 1.15rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  transition: transform var(--transition), background var(--transition);
+}
+
+.whatsapp-float svg {
+  width: 20px;
+  height: 20px;
+  color: #25d366;
+  flex-shrink: 0;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+  background: #1a472d;
 }
 
 /* Hero Section */
@@ -1354,8 +1447,46 @@ h2 {
 }
 
 @media (max-width: 600px) {
-  .currency-toggle {
+  .header-inner {
+    height: 68px;
+    gap: 0.6rem;
+  }
+  .header-actions .currency-toggle {
     display: none;
+  }
+  .brand-crest {
+    width: 28px;
+    height: 28px;
+  }
+  .brand-name {
+    font-size: 1rem;
+    letter-spacing: 0.12em;
+  }
+  .brand-sub {
+    font-size: 0.54rem;
+    letter-spacing: 0.2em;
+  }
+  .announcement-bar {
+    font-size: 0.65rem;
+    letter-spacing: 0.07em;
+    padding: 0.45rem 0.65rem;
+  }
+  .section {
+    padding: 3.5rem 0;
+  }
+  .catalog-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-pill {
+    white-space: nowrap;
+    flex-shrink: 0;
   }
   .product-grid,
   .heritage-cards,
@@ -1364,11 +1495,43 @@ h2 {
   .pillars-grid {
     grid-template-columns: 1fr;
   }
-  .hero-content {
-    padding: 4.5rem 0 3rem;
+  .hero {
+    min-height: 76vh;
   }
-  .brand-name {
-    font-size: 1.08rem;
-    letter-spacing: 0.14em;
+  .hero-content {
+    padding: 3.5rem 0 2.5rem;
+  }
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+  .showroom-form-card {
+    padding: 1.4rem;
+  }
+  .modal-body {
+    padding: 1.4rem;
+  }
+  .modal-media {
+    min-height: 240px;
+  }
+  .newsletter-form {
+    flex-direction: column;
+  }
+  .luxury-form input,
+  .luxury-form select,
+  .luxury-form textarea,
+  .modal-options input,
+  .modal-options select,
+  .checkout-form input,
+  .newsletter-form input,
+  .sort-wrap select {
+    font-size: 16px;
+  }
+  .whatsapp-float {
+    right: 0.9rem;
+    bottom: 0.9rem;
+    padding: 0.68rem 1rem;
+  }
+  .site-footer {
+    padding-bottom: 4.5rem;
   }
 }

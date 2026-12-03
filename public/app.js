@@ -327,6 +327,10 @@
     if (e.target === productModal) closeQuickView();
   });
 
+  const WHATSAPP_BASE = 'https://wa.me/234904280785';
+  const modalWhatsappBtn = document.getElementById('modalWhatsappBtn');
+  const bagWhatsappBtn = document.getElementById('bagWhatsappBtn');
+
   modalAddBtn.addEventListener('click', () => {
     if (!state.activeProduct) return;
     const size = document.getElementById('modalSize').value;
@@ -335,6 +339,51 @@
     closeQuickView();
     openBag();
   });
+
+  if (modalWhatsappBtn) {
+    modalWhatsappBtn.addEventListener('click', (e) => {
+      if (!state.activeProduct) return;
+      const size = document.getElementById('modalSize').value;
+      const engraving = document.getElementById('modalEngraving').value.trim();
+      const price = formatMoney(state.activeProduct.priceUsd, state.activeProduct.priceNgn);
+      const msg = [
+        `Hello Olofa Enterprises, I am interested in:`,
+        `- Piece: ${state.activeProduct.name} (${state.activeProduct.sku})`,
+        `- Listed Price: ${price}`,
+        `- Size/Length: ${size}`,
+        engraving ? `- Engraving: "${engraving}"` : ''
+      ]
+        .filter(Boolean)
+        .join('\n');
+      modalWhatsappBtn.href = `${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`;
+    });
+  }
+
+  if (bagWhatsappBtn) {
+    bagWhatsappBtn.addEventListener('click', () => {
+      if (!state.bag.length) return;
+      const lines = state.bag.map((item, idx) => {
+        const linePrice = formatMoney(item.priceUsd * item.qty, item.priceNgn * item.qty);
+        return `${idx + 1}. ${item.name} (${item.sku}) x${item.qty} | Size: ${item.size}${
+          item.engraving ? ` | Engraving: "${item.engraving}"` : ''
+        } — ${linePrice}`;
+      });
+      const totalUsd = state.bag.reduce((s, i) => s + i.priceUsd * i.qty, 0);
+      const totalNgn = state.bag.reduce((s, i) => s + i.priceNgn * i.qty, 0);
+      const customer = document.getElementById('orderName').value.trim();
+      const city = document.getElementById('orderCity').value.trim();
+      const msg = [
+        `Hello Olofa Enterprises, I would like to place this jewelry order:`,
+        ...lines,
+        `Subtotal: ${formatMoney(totalUsd, totalNgn)}`,
+        customer ? `Name: ${customer}` : '',
+        city ? `Delivery City: ${city}` : ''
+      ]
+        .filter(Boolean)
+        .join('\n');
+      window.open(`${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  }
 
   openBagBtn.addEventListener('click', openBag);
   closeBagBtn.addEventListener('click', closeBag);
