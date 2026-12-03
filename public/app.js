@@ -327,7 +327,7 @@
     if (e.target === productModal) closeQuickView();
   });
 
-  const WHATSAPP_BASE = 'https://wa.me/234904280785';
+  const WHATSAPP_BASE = 'https://wa.me/2349042807835';
   const modalWhatsappBtn = document.getElementById('modalWhatsappBtn');
   const bagWhatsappBtn = document.getElementById('bagWhatsappBtn');
 
