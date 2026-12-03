@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olofa Enterprises — Fine Jewelry, Diamonds & Bespoke Gold</title>
+  <meta
+    name="description"
+    content="Olofa Enterprises — Fine jewelry house specializing in hallmarked 18K & 22K gold, GIA-certified diamonds, and bespoke heirloom commissions."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>
+      Complimentary Armored &amp; Insured Delivery Worldwide &nbsp;·&nbsp; Private Salon Viewings in Ibadan &amp; Victoria Island, Lagos
+    </p>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-left" aria-label="Primary">
+        <a href="#collections">Collections</a>
+        <a href="#bespoke">Bespoke</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#showroom">Showroom</a>
+      </nav>
+
+      <a href="#" class="brand-logo" aria-label="Olofa Enterprises Home">
+        <svg class="brand-crest" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <polygon points="18,2 34,18 18,34 2,18" stroke="currentColor" stroke-width="1.25" />
+          <polygon points="18,7 29,18 18,29 7,18" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+          <circle cx="18" cy="18" r="3" fill="currentColor" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">OLOFA ENTERPRISES</span>
+          <span class="brand-sub">Fine Jewelry House</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <div class="currency-toggle" role="group" aria-label="Currency selector">
+          <button type="button" class="currency-btn active" data-currency="USD">USD $</button>
+          <button type="button" class="currency-btn" data-currency="NGN">NGN ₦</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="Search pieces">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.5-3.5" />
+          </svg>
+        </button>
+
+        <button type="button" class="bag-btn" id="openBagBtn" aria-label="Open Shopping Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 8h12l1 13H5L6 8z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span>Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Nav -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#collections">Collections</a>
+      <a href="#bespoke">Bespoke Atelier</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#showroom">Private Showroom</a>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-drawer-inner">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search gold signets, diamond rings, emerald drops, 22K chains..."
+          aria-label="Search jewelry catalog"
+        />
+        <button type="button" id="clearSearchBtn" class="text-link">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-media">
+      <img
+        src="images/hero-jewelry.jpg"
+        alt="Olofa Enterprises 18K gold signet ring, diamond tennis bracelet, and sculptural gold chain on dark obsidian"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <span class="eyebrow">OLOFA ENTERPRISES &nbsp;·&nbsp; EST. FINE GOLD &amp; DIAMONDS</span>
+      <h1>Timeless Craft.<br /><em>Modern Legacy.</em></h1>
+      <p class="hero-lead">
+        Hand-finished 18K &amp; 22K solid gold, GIA-certified diamonds, and heirloom jewelry curated by
+        Olofa Enterprises for discerning collectors and milestone moments.
+      </p>
+      <div class="hero-cta-row">
+        <a href="#collections" class="btn btn-gold">Explore Collections</a>
+        <a href="#showroom" class="btn btn-outline">Book Private Viewing</a>
+      </div>
+    </div>
+
+    <div class="hero-pillars">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <span class="pillar-title">Hallmarked Purity</span>
+          <span class="pillar-desc">Certified 18K &amp; 22K Solid Gold</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-title">GIA Provenance</span>
+          <span class="pillar-desc">Ethically Sourced Natural Diamonds</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-title">Bespoke Atelier</span>
+          <span class="pillar-desc">Custom Monograms &amp; Commissions</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-title">Lifetime Care</span>
+          <span class="pillar-desc">Complimentary Polishing &amp; Inspection</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Collection Section -->
+  <section class="section collections-section" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow dark-eyebrow">SIGNATURE VAULT</span>
+          <h2>Curated Fine Jewelry</h2>
+        </div>
+        <p class="section-sub">
+          Every creation from Olofa Enterprises balances architectural weight with luminous stone setting,
+          delivered in our walnut presentation chest with full certification.
+        </p>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filter by category">
+          <button type="button" class="filter-pill active" data-category="All">All Pieces</button>
+          <button type="button" class="filter-pill" data-category="Rings">Rings</button>
+          <button type="button" class="filter-pill" data-category="Necklaces">Necklaces</button>
+          <button type="button" class="filter-pill" data-category="Bracelets">Bracelets</button>
+          <button type="button" class="filter-pill" data-category="Earrings">Earrings</button>
+          <button type="button" class="filter-pill" data-category="Cufflinks & Gent's">Cufflinks &amp; Gent's</button>
+        </div>
+
+        <div class="sort-wrap">
+          <label for="sortSelect">Sort:</label>
+          <select id="sortSelect" aria-label="Sort jewelry">
+            <option value="featured">Featured Selection</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Populated dynamically from /api/products -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Bespoke Atelier Section -->
+  <section class="section bespoke-section" id="bespoke">
+    <div class="container bespoke-grid">
+      <div class="bespoke-visual">
+        <img
+          src="images/atelier-craft.jpg"
+          alt="Olofa Enterprises master goldsmith workbench with loupe, gold rings, and loose diamonds"
+        />
+        <div class="bespoke-badge-card">
+          <span class="badge-num">14–21 Days</span>
+          <span class="badge-label">Bespoke Turnaround from CAD Sketch to Hand-Polish</span>
+        </div>
+      </div>
+
+      <div class="bespoke-form-wrap">
+        <span class="eyebrow">BESPOKE ATELIER</span>
+        <h2>Commission a One-of-One Piece</h2>
+        <p class="bespoke-intro">
+          Whether crafting a custom family signet, sourcing a rare solitaire diamond, or creating matched wedding bands,
+          Olofa Enterprises works privately with you from gemstone selection to final hallmarking.
+        </p>
+
+        <form id="bespokeForm" class="luxury-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bespokeName">Full Name</label>
+              <input type="text" id="bespokeName" name="name" required placeholder="e.g. Chief Adewale O." />
+            </div>
+            <div class="form-group">
+              <label for="bespokeEmail">Email Address</label>
+              <input type="email" id="bespokeEmail" name="email" required placeholder="you@domain.com" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bespokePhone">Phone / WhatsApp</label>
+              <input type="tel" id="bespokePhone" name="phone" placeholder="+234 800 000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="bespokePiece">Piece Category</label>
+              <select id="bespokePiece" name="pieceType">
+                <option value="Engagement / Solitaire Ring">Engagement / Solitaire Ring</option>
+                <option value="Custom Crest Signet Ring">Custom Crest Signet Ring</option>
+                <option value="22K Gold Chain or Medallion">22K Gold Chain or Medallion</option>
+                <option value="Diamond Bracelet / Cuff">Diamond Bracelet / Cuff</option>
+                <option value="Bridal Suite / Set">Bridal Suite / Full Set</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bespokeMetal">Preferred Metal</label>
+              <select id="bespokeMetal" name="metal">
+                <option value="18K Yellow Gold">18K Yellow Gold</option>
+                <option value="22K Solid Gold">22K Solid Gold</option>
+                <option value="18K White Gold">18K White Gold</option>
+                <option value="18K Rose Gold">18K Rose Gold</option>
+                <option value="950 Platinum">950 Platinum</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bespokeBudget">Estimated Budget</label>
+              <select id="bespokeBudget" name="budget">
+                <option value="$2,500 – $5,000">$2,500 – $5,000 (₦4M – ₦8M)</option>
+                <option value="$5,000 – $12,000">$5,000 – $12,000 (₦8M – ₦19M)</option>
+                <option value="$12,000 – $25,000">$12,000 – $25,000 (₦19M – ₦40M)</option>
+                <option value="$25,000+">$25,000+ (Private High Jewelry)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bespokeNotes">Vision, Engraving or Gemstone Notes</label>
+            <textarea
+              id="bespokeNotes"
+              name="notes"
+              rows="3"
+              placeholder="Share ring size, preferred diamond cut, family initials, or target occasion date..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-full">Request Bespoke Consultation</button>
+          <div class="form-feedback" id="bespokeFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Heritage & Standards (Light Editorial Section) -->
+  <section class="section heritage-section" id="heritage">
+    <div class="container">
+      <div class="heritage-header">
+        <span class="eyebrow dark-eyebrow">THE HOUSE OF OLOFA ENTERPRISES</span>
+        <h2>Built on Trust, Measured in Carats.</h2>
+        <p>
+          Founded with a singular dedication to enduring value and refined artistry, Olofa Enterprises bridges
+          West African gold heritage with contemporary international high-jewelry standards. Every gram is verified;
+          every stone is independently graded.
+        </p>
+      </div>
+
+      <div class="heritage-cards">
+        <article class="heritage-card">
+          <span class="card-num">01</span>
+          <h3>Assayed &amp; Hallmarked</h3>
+          <p>
+            Every 18K (750) and 22K (916) piece undergoes spectrometer verification and carries the official
+            Olofa Enterprises purity stamp.
+          </p>
+        </article>
+        <article class="heritage-card">
+          <span class="card-num">02</span>
+          <h3>Direct Diamond Sourcing</h3>
+          <p>
+            We partner directly with ethical sightholders in Antwerp and Dubai to hand-select VVS–VS clarity
+            diamonds with GIA dossiers.
+          </p>
+        </article>
+        <article class="heritage-card">
+          <span class="card-num">03</span>
+          <h3>Discreet Armored Delivery</h3>
+          <p>
+            Same-day private courier across Ibadan and Lagos, and fully insured international door-to-door
+            delivery to London, New York, and Dubai.
+          </p>
+        </article>
+        <article class="heritage-card">
+          <span class="card-num">04</span>
+          <h3>Buyback &amp; Upgrade Guarantee</h3>
+          <p>
+            True fine jewelry retains intrinsic wealth. Enjoy lifetime complimentary ultrasonic cleaning and
+            transparent upgrade privileges.
+          </p>
+        </article>
+      </div>
+
+      <div class="testimonial-strip">
+        <blockquote>
+          “Olofa Enterprises crafted my wedding band and my wife’s emerald drops with astonishing precision. The
+          weight of the 22K gold and the discreet private delivery exceeded every expectation.”
+          <cite>— Tunde &amp; Amaka B., Victoria Island, Lagos</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Private Showroom & Concierge Booking -->
+  <section class="section showroom-section" id="showroom">
+    <div class="container showroom-grid">
+      <div class="showroom-info">
+        <span class="eyebrow">PRIVATE SALON &amp; CONCIERGE</span>
+        <h2>Experience Our Vault in Person</h2>
+        <p>
+          For high-value acquisitions and bridal consultations, Olofa Enterprises welcomes clients by private
+          appointment in our secure lounges or via encrypted 4K video viewing.
+        </p>
+
+        <div class="salon-locations">
+          <div class="salon-card">
+            <h4>Ibadan Flagship Salon</h4>
+            <p>Bodija Prestige Crescent, Ibadan, Oyo State</p>
+            <span>Mon – Sat · 10:00 AM – 6:00 PM WAT</span>
+          </div>
+          <div class="salon-card">
+            <h4>Victoria Island Private Suite</h4>
+            <p>Adeola Odeku Executive Tower, Lagos</p>
+            <span>By Private Appointment Only</span>
+          </div>
+          <div class="salon-card">
+            <h4>Direct Concierge Line</h4>
+            <p>concierge@olofaenterprises.com</p>
+            <span>+234 (0) 800 656 3200</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="showroom-form-card">
+        <h3>Schedule a Private Viewing</h3>
+        <form id="appointmentForm" class="luxury-form">
+          <div class="form-group">
+            <label for="apptName">Your Name</label>
+            <input type="text" id="apptName" name="name" required placeholder="Full Name" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="apptEmail">Email</label>
+              <input type="email" id="apptEmail" name="email" required placeholder="you@domain.com" />
+            </div>
+            <div class="form-group">
+              <label for="apptPhone">Phone / WhatsApp</label>
+              <input type="tel" id="apptPhone" name="phone" required placeholder="+234..." />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="apptLocation">Preferred Salon</label>
+              <select id="apptLocation" name="location">
+                <option value="Ibadan Flagship Salon">Ibadan Flagship Salon</option>
+                <option value="Victoria Island, Lagos Suite">Victoria Island, Lagos Suite</option>
+                <option value="Private 4K Video Concierge">Private 4K Video Concierge</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apptDate">Preferred Date</label>
+              <input type="date" id="apptDate" name="preferredDate" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Confirm Appointment Request</button>
+          <div class="form-feedback" id="appointmentFeedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-text">
+          <span class="brand-name">OLOFA ENTERPRISES</span>
+          <span class="brand-sub">Fine Jewelry &amp; Bespoke Gold House</span>
+        </div>
+        <p>
+          Curators of hallmarked 18K &amp; 22K gold, investment-grade diamonds, and timeless heirlooms.
+          Owned and directed by Olofa Enterprises.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Collections</h4>
+        <a href="#collections" data-footer-cat="Rings">Signet &amp; Diamond Rings</a>
+        <a href="#collections" data-footer-cat="Necklaces">22K Gold Chains</a>
+        <a href="#collections" data-footer-cat="Bracelets">Tennis Bracelets &amp; Cuffs</a>
+        <a href="#collections" data-footer-cat="Earrings">Emerald &amp; Diamond Drops</a>
+        <a href="#collections" data-footer-cat="Cufflinks & Gent's">Executive Cufflinks</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Client Services</h4>
+        <a href="#bespoke">Bespoke Commissions</a>
+        <a href="#showroom">Private Appointments</a>
+        <a href="#heritage">GIA &amp; Hallmark Standards</a>
+        <a href="#showroom">Insured Global Courier</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>The Private Circle</h4>
+        <p>Receive early access to vault releases, rare loose stones, and trunk shows.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email address" />
+          <button type="submit" class="btn btn-gold">Join</button>
+        </form>
+        <div class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="yearNow"></span> Olofa Enterprises. All Rights Reserved.</span>
+      <span>Hallmarked Gold · GIA Certified · Worldwide Insured Delivery</span>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close details">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="modal-sku" id="modalSku"></span>
+          <h3 id="modalTitle"></h3>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+          <div class="modal-price" id="modalPrice"></div>
+          <p class="modal-desc" id="modalDesc"></p>
+
+          <div class="modal-specs" id="modalSpecs"></div>
+
+          <div class="modal-options">
+            <div class="form-group">
+              <label for="modalSize">Select Size / Length</label>
+              <select id="modalSize"></select>
+            </div>
+            <div class="form-group">
+              <label for="modalEngraving">Complimentary Engraving (Optional)</label>
+              <input type="text" id="modalEngraving" maxlength="24" placeholder="Initials or date (max 24 chars)" />
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-gold btn-full" id="modalAddBtn">Add to Acquisition Bag</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true">
+    <aside class="bag-drawer" role="dialog" aria-modal="true" aria-label="Acquisition Bag">
+      <div class="bag-header">
+        <div>
+          <h3>Your Acquisition Bag</h3>
+          <span class="bag-sub">Complimentary Insured Delivery &amp; Walnut Box</span>
+        </div>
+        <button type="button" class="modal-close" id="closeBagBtn" aria-label="Close bag">&times;</button>
+      </div>
+
+      <div class="bag-items" id="bagItems"></div>
+
+      <div class="bag-footer" id="bagFooter">
+        <div class="bag-summary-row">
+          <span>Insured Courier Delivery</span>
+          <span class="gold-text">Complimentary</span>
+        </div>
+        <div class="bag-summary-row total">
+          <span>Subtotal</span>
+          <span id="bagSubtotal">$0</span>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+          <h4>Reserve &amp; Complete Order</h4>
+          <input type="text" id="orderName" placeholder="Full Name" required />
+          <input type="email" id="orderEmail" placeholder="Email Address" required />
+          <div class="form-row">
+            <input type="tel" id="orderPhone" placeholder="Phone / WhatsApp" required />
+            <input type="text" id="orderCity" placeholder="Delivery City (e.g. Ibadan, Lagos, London)" required />
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Confirm Acquisition Order</button>
+        </form>
+        <div class="form-feedback" id="orderFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "olofa-enterprises-jewelry",
+  "version": "1.0.0",
+  "description": "Olofa Enterprises — Fine Jewelry & Bespoke Atelier Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

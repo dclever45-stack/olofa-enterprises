@@ -1,0 +1,162 @@
+[
+  {
+    "id": "olfa-ring-01",
+    "sku": "OE-RG-104",
+    "name": "The Ibadan Sovereign Signet",
+    "category": "Rings",
+    "subtitle": "18K Yellow Gold · Brushed Black Onyx & Baguette Diamonds",
+    "priceUsd": 3450,
+    "priceNgn": 5520000,
+    "image": "images/ring-signet.jpg",
+    "badge": "Signature Gent's",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Solid Yellow Gold (750 Hallmarked)",
+      "Gemstones": "Hand-cut Black Onyx, 0.36ct VS1 Baguette Diamonds",
+      "Weight": "16.4 grams",
+      "Origin": "Crafted by Olofa Enterprises Atelier"
+    },
+    "sizes": ["US 8", "US 9", "US 10", "US 11", "US 12"],
+    "description": "An architectural statement signet forged in solid 18K yellow gold. Anchored by satin-brushed natural black onyx and flanked by channel-set baguette diamonds for unmistakable presence."
+  },
+  {
+    "id": "olfa-ring-02",
+    "sku": "OE-RG-208",
+    "name": "Aurelia Solitaire Engagement Ring",
+    "category": "Rings",
+    "subtitle": "18K Yellow Gold · 1.85ct GIA Oval Diamond & Pavé Band",
+    "priceUsd": 7800,
+    "priceNgn": 12480000,
+    "image": "images/ring-solitaire.jpg",
+    "badge": "GIA Certified",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Yellow Gold with Platinum Prongs",
+      "Center Stone": "1.85ct Natural Diamond (E Color, VVS2, GIA)",
+      "Band": "0.42ct Micro-Pavé Accent Diamonds",
+      "Certification": "GIA Dossier Included"
+    },
+    "sizes": ["US 5", "US 6", "US 7", "US 8", "US 9"],
+    "description": "Designed to capture light from every angle, the Aurelia pairs a luminous GIA-certified center diamond with a delicate knife-edge pavé band crafted in warm 18K gold."
+  },
+  {
+    "id": "olfa-neck-01",
+    "sku": "OE-NK-301",
+    "name": "Olofa Imperial Curb Medallion",
+    "category": "Necklaces",
+    "subtitle": "22K Solid Yellow Gold · Hand-Engraved Crest Pendant",
+    "priceUsd": 5900,
+    "priceNgn": 9440000,
+    "image": "images/necklace-medallion.jpg",
+    "badge": "22K Heritage",
+    "featured": true,
+    "specs": {
+      "Metal": "22K Solid Yellow Gold (916 Hallmarked)",
+      "Chain Style": "7mm Hand-Soldered Curb Link",
+      "Weight": "42.0 grams total",
+      "Clasp": "Double-Safety Box Lock"
+    },
+    "sizes": ["20 inches", "22 inches", "24 inches"],
+    "description": "Richly lustrous 22-karat gold links hand-assembled and paired with an heirloom crest medallion. Built to carry legacy across generations."
+  },
+  {
+    "id": "olfa-neck-02",
+    "sku": "OE-NK-315",
+    "name": "Celestia Graduated Riviera Necklace",
+    "category": "Necklaces",
+    "subtitle": "18K White Gold · 11.4ct Graduated Round Diamonds",
+    "priceUsd": 14200,
+    "priceNgn": 22720000,
+    "image": "images/necklace-tennis.jpg",
+    "badge": "High Jewelry",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Rhodium-Finished White Gold",
+      "Gemstones": "11.40ct Total Weight Natural Diamonds (F-G, VS)",
+      "Length": "16.5 inches (Articulated Fit)",
+      "Setting": "Four-Prong Low-Profile Gallery"
+    },
+    "sizes": ["16 inches", "16.5 inches", "17.5 inches"],
+    "description": "Fluidly articulated so it drapes effortlessly along the collarbone, the Celestia Riviera showcases 11.4 carats of matched round brilliant diamonds."
+  },
+  {
+    "id": "olfa-brac-01",
+    "sku": "OE-BR-402",
+    "name": "Duo Sovereign Tennis & Hammered Cuff",
+    "category": "Bracelets",
+    "subtitle": "18K Yellow Gold · 4.2ct Diamond Line & Hand-Forged Cuff",
+    "priceUsd": 6400,
+    "priceNgn": 10240000,
+    "image": "images/bracelet-cuff.jpg",
+    "badge": "Bestseller",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Yellow Gold",
+      "Gemstones": "4.20ct Round Brilliant Diamonds (F, VVS-VS)",
+      "Finish": "Mirror Polish & Artisanal Hammer Texture",
+      "Edition": "Available individually or as paired set"
+    },
+    "sizes": ["6.5 inches", "7.0 inches", "7.5 inches"],
+    "description": "A striking pairing of disciplined brilliance and organic goldwork — uniting a continuous 4.2-carat diamond tennis line with a hand-planished 18K gold cuff."
+  },
+  {
+    "id": "olfa-brac-02",
+    "sku": "OE-BR-419",
+    "name": "Oluwa Rose Hinged Diamond Bangle",
+    "category": "Bracelets",
+    "subtitle": "18K Rose Gold · Flush-Set Round Brilliant Diamonds",
+    "priceUsd": 3850,
+    "priceNgn": 6160000,
+    "image": "images/bracelet-bangle.jpg",
+    "badge": "New Arrival",
+    "featured": false,
+    "specs": {
+      "Metal": "18K Warm Rose Gold",
+      "Gemstones": "0.85ct Flush-Set Diamonds (E-F, VVS)",
+      "Mechanism": "Concealed Spring Hinge with Safety Latch",
+      "Profile": "Oval Ergonomic Wrist Contour"
+    },
+    "sizes": ["Small (15.5cm)", "Medium (16.5cm)", "Large (18cm)"],
+    "description": "Minimalist sophistication shaped for daily wear. Precision-milled in 18K rose gold with recessed diamonds that catch subtle evening light."
+  },
+  {
+    "id": "olfa-ear-01",
+    "sku": "OE-ER-507",
+    "name": "Zaria Colombian Emerald Drops",
+    "category": "Earrings",
+    "subtitle": "18K Yellow Gold · Step-Cut Emeralds & Diamond Halos",
+    "priceUsd": 5200,
+    "priceNgn": 8320000,
+    "image": "images/earrings-emerald.jpg",
+    "badge": "Limited Edition",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Yellow Gold",
+      "Center Stones": "3.10ct Matched Octagonal Natural Emeralds",
+      "Halo": "0.95ct Marquise & Round Diamond Accents",
+      "Closure": "Secure French Leverback"
+    },
+    "sizes": ["Standard Drop (28mm)"],
+    "description": "Velvety deep-green emeralds framed by luminous white diamond halos, suspended from articulated 18K gold ear wires for graceful movement."
+  },
+  {
+    "id": "olfa-cuff-01",
+    "sku": "OE-CF-601",
+    "name": "Executive Onyx & Gold Cufflinks",
+    "category": "Cufflinks & Gent's",
+    "subtitle": "18K Yellow Gold · Faceted Black Onyx & Engraved Bar",
+    "priceUsd": 2150,
+    "priceNgn": 3440000,
+    "image": "images/cufflinks-watch.jpg",
+    "badge": "Gentleman's Edit",
+    "featured": true,
+    "specs": {
+      "Metal": "18K Solid Yellow Gold",
+      "Inlay": "Mirror-Polished Natural Black Onyx",
+      "Backing": "Swivel Whale-Back Post",
+      "Packaging": "Walnut & Suede Presentation Box"
+    },
+    "sizes": ["One Size (16mm Face)"],
+    "description": "Crafted for black-tie evenings and boardroom leadership. Precision-beveled 18K gold frames deep black onyx, finished with the discreet Olofa Enterprises hallmark."
+  }
+]
